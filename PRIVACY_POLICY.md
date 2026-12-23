@@ -74,7 +74,7 @@ During active wardriving sessions, the app may keep your screen on to maintain G
 ## Your Choices
 
 - **Location Services**: You can disable location permissions in your device settings, though this will limit the app’s mapping functionality
-- **Offline Mode**: You can use passive receive-only mode without uploading data
+- **Offline Mode**: Discovery (called Passive in older versions) and Trace send direct radio requests. The app saves coverage data on your phone so you can choose whether to upload it later.
 - **Data Deletion**: Contact us to request deletion of your contributed coverage data
 
 ## Children’s Privacy
